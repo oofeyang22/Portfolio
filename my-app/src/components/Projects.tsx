@@ -12,62 +12,62 @@ interface Project {
 
 const Projects = () => {
   const projects: Project[] = [
-    {
+
+   {
       id: 0,
+      title: 'Tasty Restaurant',
+      description: 'A full-stack web application for Tasty Restaurant, featuring user login authentication and interactive food ordering functionality for a smooth digital dining experience.',
+      image: '/assets/tasty.png',
+      projectUrl: 'https://tasty-restaurant-nu.vercel.app/'
+    },
+    {
+      id: 1,
+      title: 'Emeritus Hotels',
+      description: 'A fast, responsive hospitality showcase website built with Vite, presenting rooms, amenities, and property highlights of Emeritus Hotels through a clean, modern user interface.',
+      image: '/assets/emeritus.png',
+      projectUrl: 'https://emeritus-hotels.vercel.app/'
+    },
+    {
+      id: 2,
+      title: 'Joy Hospital',
+      description: 'A website for an hospital named Joy Hospital built using Vite. There are 10 webpages with detailed info about the services and facilities of the hospital.',
+      image: '/assets/joy.png',
+      projectUrl: 'https://joy-hospital-rgwd.vercel.app/'
+    },
+    {
+      id: 3,
       title: 'Yangy Plumbing',
       description: 'A website for a Plumbing company named Yangy Plumbing built using NextJS. Users can see all the important and send enquiries through a contact form.',
       image: '/assets/Plumber.png',
       projectUrl: 'https://yangy-plumbing.vercel.app/'
     },
     {
-      id: 1,
-      title: 'Joy Hospital',
-      description: 'A website for an hospital named Joy Hospital built using Vite. There are 10 webpages with detailed info about the services and facilities of the hospital.',
-      image: '/assets/joy.png',
-      projectUrl: 'https://joy-hospital-rgwd.vercel.app/'
-    },
-
-      {
-      id: 2,
+      id: 4,
       title: 'Yangyshop',
       description: 'An e-commerce website built using NextJS. There is user authentication, proper data fetching, and stripe integration for payment.',
       image: '/assets/yangyshop.png',
       projectUrl: 'https://yangymin.vercel.app/'
     },
       {
-      id: 3,
+      id: 5,
       title: 'Easyshop',
       description: 'This is an e-commerce website built using Vite for the interface. The backend was built using MongoDB, Express.js, and NodeJS.',
       image: '/assets/shop.png',
       projectUrl: 'https://luxurystore-7d5q.vercel.app/'
     },
     {
-      id: 4,
+      id: 6,
       title: 'Yangymin',
       description: 'This is a dashboard built entirely using Shadcn components. It contains area charts, line charts, bar charts, and pie charts, which show different info.',
       image: '/assets/shadcn.png',
       projectUrl: 'https://github.com/oofeyang22/Yangymin'
     },
     {
-      id: 5,
-      title: 'Textify',
-      description: 'This is a fullstack website using NextJS, Auth.js, and MongoDB. There is user authentication, blog functionality, and an admin panel.',
-      image: '/assets/textify.png',
-      projectUrl: 'https://textify-puce.vercel.app/'
-    },
-    {
-      id: 6,
+      id: 7,
       title: 'Sella',
       description: 'This is an admin dashboard for an e-commerce business using NextJS. Not buit for mobile. For login, Username-Harry, password-1234',
       image: '/assets/sella.png',
       projectUrl: 'https://sella-self.vercel.app/'
-    },
-    {
-      id: 7,
-      title: 'Worldwunda',
-      description: 'This is a coding project, whereby I created a visually appealing tourist website, which shows some of the best tourist sites across the world. It was built using ReactJS and Hygraph CMS.',
-      image: '/assets/worldwunda.jpg',
-      projectUrl: 'https://world-wunda.vercel.app/'
     },
     {
       id: 8,
